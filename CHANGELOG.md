@@ -1,5 +1,13 @@
 # Registro de cambios · Consola master
 
+## [1.2.0] · 2026-12-22
+### Agregado
+- **BP-cal y Previsión meteorológica también se administran desde acá**, igual que Tableros: apps y módulos por empresa, roles, módulos por persona, altas y bajas. En Previsión meteorológica se suma el rol de capitán.
+- Cambiar el nombre y las notas de una empresa. El nombre cambia en las tres apps.
+- En Control, cada app se puede volver a sus permisos propios por separado.
+### Base de datos
+- Necesita `020_master_bpcal_meteo.sql` (`prevision-datos`).
+
 ## [1.1.0] · 2026-12-22
 ### Agregado
 - Etapa 2: **Tableros se administra desde acá.** Alta de empresas y personas, apps y módulos habilitados por empresa, roles, módulos por persona, baja solo de lo elegido o total, límite de personas, unión de empresas y acciones sobre la cuenta.
