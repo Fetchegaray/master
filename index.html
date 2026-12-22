@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self' https://hhyiekkwjxtomrpmrdeb.supabase.co; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow">
+<title>Consola master · STI</title>
+<link rel="stylesheet" href="css/fuentes.css?v=1.0.0"><link rel="stylesheet" href="css/master.css?v=1.0.0">
+</head>
+<body>
+<div id="login" hidden><div class="lbox">
+  <h1>CONSOLA MASTER<span>·</span>STI</h1><p class="hint">Solo para superadministradores. Usá el mismo usuario y segundo factor que en las apps.</p>
+  <form id="auCred"><label>Correo<input type="email" id="auEmail" autocomplete="username" required></label><label>Contraseña<input type="password" id="auPw" autocomplete="current-password" required></label><button class="btn pri" id="auGo">Entrar</button></form>
+  <form id="auMfa" hidden><label>Código de 6 números de tu app de autenticación<input id="auCode" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="7" required></label><button class="btn pri">Verificar</button></form>
+  <div id="auMsg" role="status"></div>
+</div></div>
+<div id="app" hidden>
+  <header id="top"><button id="logo" data-ir="tablero">CONSOLA MASTER<span>·</span>STI</button>
+    <nav id="nav"></nav>
+    <div id="busca"><input type="search" id="q" placeholder="Buscar empresa, persona, app o módulo…  ( / )" aria-label="Buscar" autocomplete="off"><div id="qr" hidden></div></div>
+    <button class="btn" data-a="recargar" title="Volver a leer los datos">Actualizar</button><button class="btn" data-a="salir">Salir</button></header>
+  <div id="aviso" hidden></div>
+  <main id="main"></main>
+</div>
+<aside id="pan" hidden aria-label="Detalle"></aside>
+<div id="velo" hidden><div id="modal" role="dialog" aria-modal="true"></div></div>
+<div id="tip" hidden role="tooltip"></div><div id="toast" role="status"></div>
+<script src="vendor/supabase.js?v=1.0.0"></script><script src="js/sesion.js?v=1.0.0"></script><script src="js/graficos.js?v=1.0.0"></script><script src="js/master.js?v=1.0.0"></script>
+</body>
+</html>
