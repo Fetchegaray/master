@@ -1,5 +1,12 @@
 # Registro de cambios · Consola master
 
+## [1.3.0] · 2026-12-25
+### Agregado
+- **SInt** (interiores de placares) se administra desde acá, igual que las otras: empresas habilitadas, módulos, roles, altas y bajas. Como nació en el master, no tiene botón para volver a permisos propios.
+- Cantidad de placares guardados en «Contenido y base de datos».
+### Base de datos
+- Necesita `021_sint.sql` (`prevision-datos`).
+
 ## [1.2.0] · 2026-12-22
 ### Agregado
 - **BP-cal y Previsión meteorológica también se administran desde acá**, igual que Tableros: apps y módulos por empresa, roles, módulos por persona, altas y bajas. En Previsión meteorológica se suma el rol de capitán.
